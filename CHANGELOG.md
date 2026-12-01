@@ -1,3 +1,23 @@
+## [2026-12] Monthly Update
+
+New features found:
+- Claude Code v2.1.332: PreSkillShellCommand hook — block skill shell commands before they run
+- Claude Code v2.1.333: Workflow can stop one agent while siblings continue (TaskStop)
+- Claude Code v2.1.333: /code-review reads REVIEW.md from repo default branch (highest priority in review agents)
+- Elicitation hook (v2.1.76): intercept/block MCP server user-input dialogs
+- PreCompact hook (v2.1.105): block auto-compaction to checkpoint files first
+- Current model family confirmed permanent pricing: Sonnet 5.5 $2/$10M, Opus 5.5 $4/$20M, Fable 5.2 $10/$50M
+- Opus 4.8 Fast + Sonnet 4.5 API retirements completed (were Nov 30 deadline)
+
+Sections updated:
+- §1 CLAUDE.md: added REVIEW.md to code block; added REVIEW.md highest-priority bullet
+- §2 Hooks: added PreSkillShellCommand, Elicitation, PreCompact to code block; added PreSkillShellCommand security-gate bullet
+- §7 Context Compaction: added PreCompact hook bullet
+- §9 Parallel Agents: added Workflow v2.1.333 stop-single-agent bullet
+- §12 Model Routing: replaced stale Nov 30 deprecation note with current model family pricing
+
+Sections removed: none
+
 ## [2026-11] Monthly Update
 
 New features found:
