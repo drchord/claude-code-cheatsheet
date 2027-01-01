@@ -63,3 +63,18 @@ Sections updated:
 - §16 Daily Decision Tree: added Files API and code_execution decision branches
 
 Sections removed: none
+
+## [2027-01] Monthly Update
+New features found:
+- Claude Opus 5.6 and Sonnet 5.6 released (Dec 21, 2026); Sonnet $2/$10, Opus $4/$20 per M tokens (per secondary news sources)
+- Async tools for Messages API and Managed Agents (Dec 9, 2026; single secondary source)
+- Claude Code 2.1.334 (Dec 1): auto-compact on most 1M models moves to ~400K; /model search box
+- /release-notes renamed /changelog (Dec 10); sandbox.allowNewRepositories (macOS, Dec 11); VS Code UI refresh
+- Not added (minor/unverified): Usage Policy crypto-attack ban, subagent panel message box
+
+Sections updated:
+- §7 Context Compaction: ~400K auto-compact threshold on 1M models; /changelog rename
+- §12 Model Routing: Sonnet 5.6 / Opus 5.6 pricing
+- §13 MCP + New API Tools: async tools bullet
+
+Sections removed: none

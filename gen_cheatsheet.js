@@ -185,7 +185,7 @@ const p1_right = [
   b("Track cache hit rate in CodeBurn — target >80% for long sessions"),
   h("7 · Context Compaction — Survival Design"),
   code([
-    "~90% context window -> auto-compaction triggers",
+    "~90% window (most 1M models: ~400K, v2.1.334) -> auto-compact",
     "",
     "LOST after compaction:    in-context data, exact wording",
     "SURVIVES compaction:      file-written artifacts, STATUS.md",
@@ -197,6 +197,7 @@ const p1_right = [
   b("Long tasks: checkpoint to files every ~10 major steps"),
   b("API: POST /v1/messages with type:compact → signed block replaces prior turns"),
   b("PreCompact hook: block auto-compaction to checkpoint files first (v2.1.105+)"),
+  b("v2.1.334: auto-compact on most 1M models moves to ~400K; /release-notes renamed /changelog (searchable)"),
 ];
 
 const p2_left = [
@@ -247,9 +248,9 @@ const p2_right = [
   h("12 · Model Routing — Principles"),
   routingTable,
   b("Classify tier BEFORE dispatching — not after work is scoped"),
-  b("Sonnet 5.5 (default): 1M ctx, $2/$10/M in/out, $0.20/M cached reads"),
+  b("Sonnet 5.5/5.6: 1M ctx, $2/$10/M in/out (5.6 = Dec 2026, same price); 5.5 cached reads $0.20/M"),
   b("T5 orchestrator via subscription ONLY: Agent(model='opus')"),
-  b("Current family (Jun 2026+): Sonnet 5.5 $2/$10M, Opus 5.5 $4/$20M, Fable 5.2 $10/$50M"),
+  b("Current family: Sonnet 5.6 $2/$10M, Opus 5.6 $4/$20M (Dec 2026), Fable 5.2 $10/$50M"),
   h("13 · MCP + New API Tools"),
   code([
     "// Claude Code MCP (.claude/settings.json)",
@@ -265,6 +266,7 @@ const p2_right = [
   b("Files API (GA Aug 2026): 500 MB/file, 1 TB org — ref across requests"),
   b("Inline tools beta: define tools in mid-convo system msg (inline-tools-2026-09-15)"),
   b("Models API reports capabilities per-model: web_search, code_execution, thinking_toggle"),
+  b("Async tools (Dec 2026): Messages API + Managed Agents keep working while slow tool calls run"),
   h("14 · Memory System + Failure Modes"),
   code([
     "MEMORY.md  (index, loaded every session)",
